@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="DevHobby.RecruitmentQA/DevHobby.RecruitmentQA.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="DevHobby.RecruitmentQA.Tests/DevHobby.RecruitmentQA.Tests.csproj" Id="6ba216a7-71b9-47ba-9d8d-872e6036a8f9" />
+  </Folder>
+</Solution>
